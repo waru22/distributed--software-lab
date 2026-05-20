@@ -1,2 +1,4 @@
-# distributed--software-lab
+# Git hub Lab sheet
+Name:-Waruni Nawarathna
+
 README.md
